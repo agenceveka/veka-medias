@@ -17,7 +17,7 @@ if cfg.get("airline_logo"):
 def html(w, h, story):
     pad = 70
     band = (880 if story else 580) if cfg.get("background") else (760 if story else 430)
-    bandbg = (f"linear-gradient(90deg,rgba(10,42,102,.85) 0%,rgba(10,42,102,.35) 60%,rgba(10,42,102,.1) 100%),url('background.png') center/cover"
+    bandbg = (f"linear-gradient(90deg,rgba(10,42,102,.85) 0%,rgba(10,42,102,.35) 60%,rgba(10,42,102,.1) 100%),url('background.png') center 65%/cover"
               if cfg.get("background") else f"linear-gradient(160deg,{BLUE} 0%,{NAVY} 100%)")
     top = 230 if story else 70
     logo = f'<img src="airline_logo.png" style="max-height:{70 if story else 58}px;max-width:520px;display:block">' if cfg.get("airline_logo") else ""
@@ -35,7 +35,7 @@ body{{width:{w}px;height:{h}px;overflow:hidden;font-family:'Poppins',sans-serif;
     <div style="display:flex;align-items:center;gap:12px;background:{YELLOW};color:{NAVY};border-radius:999px;padding:10px 26px;font-weight:800;font-size:26px;letter-spacing:.08em">
       <svg width="30" height="30" viewBox="0 0 24 24"><path fill="{NAVY}" d="M12 2 1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V9h2v4z"/></svg>{cfg['label']}</div>
   </div>
-  <div style="font-size:{70 if story else 58}px;font-weight:800;line-height:1.08;margin-top:{60 if story else 46}px;max-width:{'100%' if not cfg.get('background') else ('820px' if story else '640px')};text-shadow:0 2px 18px rgba(0,0,0,.35)">{cfg['title']}</div>
+  <div style="font-size:{70 if story else 52}px;font-weight:800;line-height:1.08;margin-top:{60 if story else 34}px;max-width:{'100%' if not cfg.get('background') else ('640px' if story else '560px')};text-shadow:0 2px 18px rgba(0,0,0,.35)">{cfg['title']}</div>
 </div>
 <div style="position:absolute;left:{pad - 20}px;right:{pad - 20}px;top:{band - (150 if cfg.get("background") else 70)}px;background:#fff;border-radius:34px;box-shadow:0 24px 60px rgba(10,42,102,.18);padding:44px 50px 46px">
   <div style="display:flex;justify-content:space-between;align-items:center;gap:30px">
