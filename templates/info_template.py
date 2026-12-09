@@ -31,7 +31,7 @@ body{{width:{w}px;height:{h}px;overflow:hidden;font-family:'Poppins',sans-serif;
 <div style="position:absolute;left:0;right:0;top:0;height:{band}px;background:{bandbg}"></div>
 <div style="position:absolute;left:{pad}px;right:{pad}px;top:{top}px;color:#fff">
   <div style="display:flex;justify-content:space-between;align-items:center">
-    <div class="logo w" style="font-size:50px"><span class="v">V</span><span class="e">EKA</span></div>
+    <div class="logo w" style="font-size:{86 if story else 74}px"><span class="v">V</span><span class="e">EKA</span></div>
     <div style="display:flex;align-items:center;gap:12px;background:{YELLOW};color:{NAVY};border-radius:999px;padding:10px 26px;font-weight:800;font-size:26px;letter-spacing:.08em">
       <svg width="30" height="30" viewBox="0 0 24 24"><path fill="{NAVY}" d="M12 2 1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V9h2v4z"/></svg>{cfg['label']}</div>
   </div>
